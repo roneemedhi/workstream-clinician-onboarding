@@ -2,7 +2,8 @@
 
 > **Healthcare workforce operations and automated clinician credentialing/onboarding pipeline.**
 
-🔗 **Live Portfolio & Sandboxes:** [productbyronee.me](https://productbyronee.me)
+🚀 **Live Interactive Demo:** [Launch App](https://provider-onboarding-cjbj.bolt.host)  
+🌐 **Full Executive Portfolio:** [productbyronee.me](https://productbyronee.me)
 
 ## Overview
 **WorkStream** streamlines healthcare staffing and clinical operations by automating license verification, compliance document collection, and shift-readiness tracking—cutting clinician time-to-deploy from weeks to days.
